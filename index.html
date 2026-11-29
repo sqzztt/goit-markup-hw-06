@@ -12,6 +12,12 @@
       referrerpolicy="no-referrer"
       rel="stylesheet"
     />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&amp;family=Roboto:wght@400;500;700&amp;display=swap"
+      rel="stylesheet"
+    />
     <link href="./css/main.css" rel="stylesheet" />
   </head>
   <body>
@@ -677,64 +683,92 @@
       role="dialog"
       tabindex="-1"
     >
-      <button aria-label="Close menu" class="mobile-close" type="button">
-        <svg aria-hidden="true" height="8" width="8">
-          <use href="./images/icons.svg#illustration"></use>
-        </svg>
-      </button>
-      <nav aria-label="Mobile">
-        <ul class="mobile-nav">
-          <li><a class="current" href="#features">Features</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
+      <div class="mobile-menu-container">
+        <button aria-label="Close menu" class="mobile-close" type="button">
+          <svg aria-hidden="true" height="8" width="8">
+            <use href="./images/icons.svg#illustration"></use>
+          </svg>
+        </button>
+        <nav aria-label="Mobile">
+          <ul class="mobile-nav">
+            <li><a class="current" href="#features">Features</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </nav>
+        <address class="mobile-address">
+          <ul class="mobile-address-list">
+            <li>
+              <a class="mobile-phone" href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+            <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+          </ul>
+        </address>
+        <ul class="mobile-social">
+          <li>
+            <a
+              aria-label="Instagram"
+              class="link-icons-footer"
+              href="https://www.instagram.com/"
+            >
+              <svg
+                aria-hidden="true"
+                class="footer-icon"
+                height="24"
+                width="24"
+              >
+                <use href="./images/icons.svg#instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a aria-label="X" class="link-icons-footer" href="https://x.com/">
+              <svg
+                aria-hidden="true"
+                class="footer-icon"
+                height="24"
+                width="24"
+              >
+                <use href="./images/icons.svg#twitter"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              aria-label="Facebook"
+              class="link-icons-footer"
+              href="https://www.facebook.com/"
+            >
+              <svg
+                aria-hidden="true"
+                class="footer-icon"
+                height="24"
+                width="24"
+              >
+                <use href="./images/icons.svg#facebook"></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              aria-label="LinkedIn"
+              class="link-icons-footer"
+              href="https://www.linkedin.com/"
+            >
+              <svg
+                aria-hidden="true"
+                class="footer-icon"
+                height="24"
+                width="24"
+              >
+                <use href="./images/icons.svg#linkedin"></use>
+              </svg>
+            </a>
+          </li>
         </ul>
-      </nav>
-      <address class="mobile-address">
-        <a class="mobile-phone" href="tel:+110001111111">+11 (000) 111-11-11</a
-        ><a href="mailto:info@devstudio.com">info@devstudio.com</a>
-      </address>
-      <ul class="mobile-social">
-        <li>
-          <a
-            aria-label="Instagram"
-            class="link-icons-footer"
-            href="https://www.instagram.com/"
-          >
-            <svg aria-hidden="true" class="footer-icon" height="24" width="24">
-              <use href="./images/icons.svg#instagram"></use>
-            </svg>
-          </a>
-        </li>
-        <li>
-          <a aria-label="X" class="link-icons-footer" href="https://x.com/">
-            <svg aria-hidden="true" class="footer-icon" height="24" width="24">
-              <use href="./images/icons.svg#twitter"></use>
-            </svg>
-          </a>
-        </li>
-        <li>
-          <a
-            aria-label="Facebook"
-            class="link-icons-footer"
-            href="https://www.facebook.com/"
-          >
-            <svg aria-hidden="true" class="footer-icon" height="24" width="24">
-              <use href="./images/icons.svg#facebook"></use>
-            </svg>
-          </a>
-        </li>
-        <li>
-          <a
-            aria-label="LinkedIn"
-            class="link-icons-footer"
-            href="https://www.linkedin.com/"
-          >
-            <svg aria-hidden="true" class="footer-icon" height="24" width="24">
-              <use href="./images/icons.svg#linkedin"></use>
-            </svg>
-          </a>
-        </li>
-      </ul>
+      </div>
     </div>
     <div class="backdrop" id="modal">
       <div
